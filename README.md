@@ -1,32 +1,33 @@
-<img width=100% src="https://capsule-render.vercel.app/api?type=waving&height=200&color=105161&text=Lucas%20Ataide&fontColor=F4F4F4&fontAlign=75&fontSize=46&subtext=Analista%20de%20Dados&subFontSize=20"/>
+# Olá, eu sou Lucas Ataide! 👋
 
-<p align="center">
-  <b>Instrutor Full Stack & Desenvolvedor Web</b><br>
-  JavaScript | React | Node.js | MySQL
-</p>
+**Full Stack Developer | Full Stack Instructor at Codi Academy**
 
----
+Desenvolvedor Full Stack e instrutor de programação, atuando no desenvolvimento de aplicações Front-end e Back-end e no ensino de tecnologias web.
 
-### 👨‍💻 Perfil Profissional
-Instrutor Full Stack e Desenvolvedor de Software focado em tecnologias web modernas. Graduado em Sistemas de Informação e Técnico em Desenvolvimento de Sistemas, com atuação na formação de novos programadores.
+## 💻 Tecnologias
 
-* 🎓 **Graduação:** Sistemas de Informação
-* 🏫 **Técnico:** Desenvolvimento de Sistemas
-* 💼 **Cargo Atual:** Instrutor Full Stack na Codi Academy
-
----
-
-### 🛠️ Stack Tecnológica
-
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
----
+## 🚀 Áreas de atuação
 
-### 🔗 Links e Portfólio
+- Desenvolvimento Front-end e Back-end
+- Desenvolvimento de APIs REST
+- Ensino de programação
+- Desenvolvimento de projetos web
 
-* [LinkedIn](https://www.linkedin.com/in/lucasataidepaiva)
+## 📂 Projetos
+
+- [API Store](https://github.com/lucasat2/api-store)
+- [Controle de gastos](https://github.com/lucasat2/controle-de-gastos)
+- [Calculadora React](https://github.com/lucasat2/calculadora-react)
+- [Cafeteria](https://github.com/lucasat2/cafeteria)
+
+## 📫 Contato
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lucasataidepaiva/)
