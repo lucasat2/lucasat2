@@ -27,6 +27,7 @@ Desenvolvedor Full Stack e instrutor de programação, atuando no desenvolviment
 - [Controle de gastos](https://github.com/lucasat2/controle-de-gastos)
 - [Calculadora React](https://github.com/lucasat2/calculadora-react)
 - [Cafeteria](https://github.com/lucasat2/cafeteria)
+- [Dio - Natty or Not](https://github.com/lucasat2/lab-natty-or-not)
 
 ## 📫 Contato
 
