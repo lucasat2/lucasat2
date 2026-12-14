@@ -14,6 +14,7 @@ Desenvolvedor Full Stack e instrutor de programação, atuando no desenvolviment
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
+
 ## 🚀 Áreas de atuação
 
 - Desenvolvimento Front-end e Back-end
@@ -23,6 +24,7 @@ Desenvolvedor Full Stack e instrutor de programação, atuando no desenvolviment
 
 ## 📂 Projetos
 
+- [Página Porfólio](https://github.com/lucasat2/porfolio)
 - [API Store](https://github.com/lucasat2/api-store)
 - [Controle de gastos](https://github.com/lucasat2/controle-de-gastos)
 - [Calculadora React](https://github.com/lucasat2/calculadora-react)
